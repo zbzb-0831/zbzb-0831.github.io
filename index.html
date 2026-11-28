@@ -1,145 +1,145 @@
-<！doctype 超文本标记语言>
-<超文本标记语言 朗="zh-CN">
-<头>
-    <元 字符集="UTF-8">
-    <元 姓名="视口" 内容="宽度=设备宽度，初始比例=1.0">
-    <标题>自介</标题>
-    <风格>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自介</title>
+    <style>
         * {
-利率为0,
-填充:0
-框大小：边框框；
-font-family:system-ui，sans-serif；
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, sans-serif;
         }
 
-        身体 {
-最低高度：100vh；
+        body {
+            min-height: 100vh;
             padding: 50px 20px;
-位置：相对；
-背景颜色：#050818；
-过量:隐藏;
+            position: relative;
+            background-color: #050818;
+            overflow: hidden;
         }
 
         /* 星空流星容器 */
         .star-bg {
-位置：固定；
-昆虫:0个
-Z指数：-1；
+            position: fixed;
+            inset: 0;
+            z-index: -1;
         }
-星标 {
-位置：绝对；
-background：#fff；
+        .star {
+            position: absolute;
+            background: #fff;
             border-radius: 50%;
-动画：闪烁2s无限轻松进出；
+            animation: twinkle 2s infinite ease-in-out;
         }
-.shooting-star{
-位置：绝对；
-高度：2px；
-背景：线性梯度(90度，#ffffff，透明)；
-动画：拍摄4s无限直线；
-不透明度：0；
+        .shooting-star {
+            position: absolute;
+            height: 2px;
+            background: linear-gradient(90deg, #ffffff, transparent);
+            animation: shoot 4s infinite linear;
+            opacity: 0;
         }
         @keyframes twinkle {
-0%，100%{不透明度：0.3；}
-50%{不透明度：1；}
+            0%,100% {opacity:0.3;}
+            50% {opacity:1;}
         }
-关键字的位置
+        @keyframes shoot {
             0% {
-变换: 变换X(0) 变换Y(0);
-不透明度：1；
+                transform: translateX(0) translateY(0);
+                opacity: 1;
             }
             100% {
-transform:translateX(-400px)translateY(400px)；
-不透明度：0；
+                transform: translateX(-400px) translateY(400px);
+                opacity: 0;
             }
         }
 
-.title{
-font-size:72px；
-颜色：#3b82f6；
-            文本对齐: 中心;
-底边距：40px；
-字体粗细：粗体；
-字符阴影：02px 8px rgba(0，0，0，0.35)；
+        .title {
+            font-size: 72px;
+            color: #3b82f6;
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: bold;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
         }
 
-.box{
-颜色：#1e3a8a；
-字体大小：18px；
-线高：2.3；
-最大宽度：520px；
-页边距：0自动30px；
-填料：24px28px；
-背景颜色：rgba(255，255，255，0.72)；
-边框：2px实心#ffd700；
-边界半径：18px；
-盒子影子: 0 8px 24px rgba(0, 0, 0, 0.25);
+        .box {
+            color: #1e3a8a;
+            font-size: 18px;
+            line-height: 2.3;
+            max-width: 520px;
+            margin: 0 auto 30px;
+            padding: 24px 28px;
+            background-color: rgba(255, 255, 255, 0.72);
+            border: 2px solid #ffd700;
+            border-radius: 18px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
         }
 
-        .分割线 {
-边缘：12px0；
-下边框：1px固体rg ba(30，58，138，0.25)；
+        .split-line {
+            margin: 12px 0;
+            border-bottom: 1px solid rgba(30, 58, 138, 0.25);
         }
 
-        .结束文本 {
-            文本对齐: 中心;
-颜色：#dbeafe；
-字体大小：18px；
-字符阴影：02px 8px rgba(0，0，0，0.4)；
-字符阴影：02px 8px rgba(0，0，0，0.4)；
-！doctype</风格>
-</头>
->其他>
-    <其他 班级="star-bg" id="starBg"></其他>
+        .end-text {
+            text-align: center;
+            color: #dbeafe;
+            font-size: 18px;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="star-bg" id="starBg"></div>
 
-    <其他 班级="title">自介!</其他>
+    <div class="title">自介!</div>
 
-    <其他 班级="box">
-        cn：甄雹./信签        cn：甄雹./信签.
-        <其他 班级="分割线"></其他>
+    <div class="box">
+        cn：甄雹./信签.
+        <div class="split-line"></div>
 
         主推：星乃一歌 初音未来<br>
         副推：宵崎奏 草薙宁宁 苗木诚 雾切响子
-        <其他 班级="分割线"></其他>
+        <div class="split-line"></div>
 
         家产：一咲 彰冬 类司 马走 捏姆 志穗志 狛日 其他随意
-        <其他 班级="分割线"></其他>
+        <div class="split-line"></div>
 
         雷点：自来熟 逆家对家 角色黑
-        <其他 班级="分割线"></其他>
+        <div class="split-line"></div>
 
         可以找我扩列呀<br>
         QQ：3933605065<br>
         我很温良（只要不冒犯到我）
-    </其他>
+    </div>
 
-    <其他 班级="结束文本">（好吧不知道写什么了）</其他>
+    <div class="end-text">（好吧不知道写什么了）</div>
 
-剧本
+<script>
 // 生成星星
-Const BG=文档.getElementById('starBg')；
-为(让 我=0;我<120;我++){
-Const s=文档.createElement('div')；
-标签: 星形
-    s.风格.宽度 = 数学.随机()*2 + 'px';
-    s.风格.高度 = s.风格.宽度;
-    s.风格.左 = 数学.随机()*100 + '%';
-    s.风格.顶端 = 数学.随机()*100 + '%';
-    s.风格.animationDelay = 数学.随机()*2 + 's';
-    BG.appendChild(s);
+const bg = document.getElementById('starBg');
+for(let i=0;i<120;i++){
+    const s = document.createElement('div');
+    s.className='star';
+    s.style.width = Math.random()*2 + 'px';
+    s.style.height = s.style.width;
+    s.style.left = Math.random()*100 + '%';
+    s.style.top = Math.random()*100 + '%';
+    s.style.animationDelay = Math.random()*2 + 's';
+    bg.appendChild(s);
 }
 // 循环生成流星
-功能 addShootingStar(){
-    Const 星标 = 文档.createElement('div');
-星标.classname='流星'；
-    星标.风格.宽度 = 数学.随机()*120 + 80 + 'px';
-    星标.风格.左 = 数学.随机()*80 + 20 + '%';
-    星标.风格.顶端 = 数学.随机()*40 + '%';
-星标.风格.animationDelay='0s'；
-BG.appendChild(星标)；
-时间过去了, 删除了, 4000);
+function addShootingStar(){
+    const star = document.createElement('div');
+    star.className='shooting-star';
+    star.style.width = Math.random()*120 + 80 + 'px';
+    star.style.left = Math.random()*80 + 20 + '%';
+    star.style.top = Math.random()*40 + '%';
+    star.style.animationDelay = '0s';
+    bg.appendChild(star);
+    setTimeout(()=>star.remove(),4000);
 }
-setInterval(addShootingStar，1200)；(addShootingStar，1200)；
-</剧本>
-</身体>
-文字影子:没有任何其他数据.</超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>></超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>></超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>></超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>文字影子:没有任何其他数据.</超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>></超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>></超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>></超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>超文本标记语言>超文本标记语言>>超文本标记语言></超文本标记语言>超文本标记语言>>
+setInterval(addShootingStar, 1200);
+</script>
+</body>
+            </html>

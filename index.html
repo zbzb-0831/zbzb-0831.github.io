@@ -20,7 +20,6 @@
             overflow: hidden;
         }
 
-        /* 星空流星容器 */
         .star-bg {
             position: fixed;
             inset: 0;
@@ -116,7 +115,6 @@
     <div class="end-text">（好吧不知道写什么了）</div>
 
 <script>
-// 生成星星
 const bg = document.getElementById('starBg');
 for(let i=0;i<120;i++){
     const s = document.createElement('div');
@@ -128,7 +126,6 @@ for(let i=0;i<120;i++){
     s.style.animationDelay = Math.random()*2 + 's';
     bg.appendChild(s);
 }
-// 循环生成流星
 function addShootingStar(){
     const star = document.createElement('div');
     star.className='shooting-star';

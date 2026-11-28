@@ -6,140 +6,140 @@
     <标题>自介</标题>
     <风格>
         * {
-            边缘: 0;
-            填充: 0;
-            箱体尺寸: 边框框;
-            字体系列: system-ui, 无衬线;
+利率为0,
+填充:0
+框大小：边框框；
+font-family:system-ui，sans-serif；
         }
 
         身体 {
-最小高度：100vh；
-            填充: 50PX 20PX;
-            位置: 相对的;
-背景颜色：#050818；
-            溢出: 隐藏的;
+最低高度：100vh；
+            padding: 50这里 20这里;
+位置：相对；
+背景色：#050818；
+过量:隐藏;
         }
 
         /* 星空流星容器 */
         .star-bg {
 位置：固定；
-            inset: 0;
-            z-index: -1;
+昆虫:0个
+Z指数：-1；
         }
-        .star {
-            position: absolute;
-            background: #fff;
+星标 {
+位置：绝对；
+background：#fff；
             border-radius: 50%;
-            animation: twinkle 2s infinite ease-in-out;
+动画：闪烁2s无限轻松进出；
         }
-        .shooting-star {
-            position: absolute;
-            height: 2px;
-            background: linear-gradient(90deg, #ffffff, transparent);
-            animation: shoot 4s infinite linear;
-            opacity: 0;
+.shooting-star{
+位置：绝对；
+height:2这里；
+背景：线性梯度(90度，#ffffff，透明)；
+动画：拍摄4s无限直线；
+不透明度：0；
         }
         @keyframes twinkle {
-            0%,100% {opacity:0.3;}
-            50% {opacity:1;}
+0%，100%{不透明度：0.3；}
+50%{不透明度：1；}
         }
-        @keyframes shoot {
+关键字的位置
             0% {
-                transform: translateX(0) translateY(0);
-                opacity: 1;
+变换: 变换X(0) 变换Y(0);
+不透明度：1；
             }
             100% {
-                transform: translateX(-400px) translateY(400px);
-                opacity: 0;
+                transform: translateX(-400这里) translateY(400这里);
+不透明度：0；
             }
         }
 
-        .title {
-            font-size: 72px;
-            color: #3b82f6;
-            text-align: center;
-            margin-bottom: 40px;
-            font-weight: bold;
-            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+.标准{
+字体大小：72px；
+颜色：#3b82f6；
+            在 text-align: 中心;
+边缘底部：40px；
+            字体重量: 这样;
+字符阴影：02px 8px rgba(0，0，0，0.35)；
         }
 
-        .box {
-            color: #1e3a8a;
-            font-size: 18px;
-            line-height: 2.3;
-            max-width: 520px;
-            margin: 0 auto 30px;
-            padding: 24px 28px;
-            background-color: rgba(255, 255, 255, 0.72);
-            border: 2px solid #ffd700;
-            border-radius: 18px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+.盒子{
+颜色：#1e3a8a；
+字体大小：18px；
+线高：2.3；
+最大宽度：520px；
+页边距：0自动30px；
+填料：24px28px；
+背景色：rgba(255，255，255，0.72)；
+边框：2px实心#ffd700；
+边界半径：18px；
+盒子影子：08这里面24这里面rgba(0，0，0，0.25)；
         }
 
-        .split-line {
-            margin: 12px 0;
-            border-bottom: 1px solid rgba(30, 58, 138, 0.25);
+.分割线{
+边缘: 12这里 0;
+边缘底部:1没有实体(30，58，138，0.25)；
         }
 
         .end-text {
-            text-align: center;
-            color: #dbeafe;
-            font-size: 18px;
-            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+文字对齐:中心;
+颜色：#dbeafe；
+字体大小：18px；
+字符影子：02这里面8这里面rgba(0，0，0，0.4)；
         }
-    </style>
-</head>
-<body>
-    <div class="star-bg" id="starBg"></div>
+    </风格>
+</头>
+<身体>身体>身体>身体>
+    <其他 班级="star-bg" id="starBg"></其他>
 
-    <div class="title">自介!</div>
+    <其他 班级="title">自介!</其他>
 
-    <div class="box">
+    <其他 班级="box">
         cn：甄雹./信签.
-        <div class="split-line"></div>
+        <其他 班级="分割线"></其他>
 
         主推：星乃一歌 初音未来<br>
         副推：宵崎奏 草薙宁宁 苗木诚 雾切响子
-        <div class="split-line"></div>
+        <其他 班级="分割线"></其他>
 
         家产：一咲 彰冬 类司 马走 捏姆 志穗志 狛日 其他随意
-        <div class="split-line"></div>
+        <其他 班级="分割线"></其他>
 
         雷点：自来熟 逆家对家 角色黑
-        <div class="split-line"></div>
+        <其他 班级="分割线"></其他>
 
         可以找我扩列呀<br>
         QQ：3933605065<br>
         我很温良（只要不冒犯到我）
-    </div>
+    </其他>
 
-    <div class="end-text">（好吧不知道写什么了）</div>
+    <其他 班级="结束文本">（好吧不知道写什么了）</其他>
 
-<script>
+<脚本>
 // 生成星星
-const bg = document.getElementById('starBg');
-for(let i=0;i<120;i++){
-    const s = document.createElement('div');
-    s.className='star';
-    s.style.width = Math.random()*2 + 'px';
-    s.style.height = s.style.width;
-    s.style.left = Math.random()*100 + '%';
-    s.style.top = Math.random()*100 + '%';
-    s.style.animationDelay = Math.random()*2 + 's';
-    bg.appendChild(s);
+Const BG=文档.getElementById('starBg')；
+为(设i=0；i<现在,我们要把它变成一个小小的小小的小小的小小的小小的小小的小小的小小的小小的小小的小小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小的小<120；i++){<120；i++){(设i=0；i<120;i++){
+常量s=document.createElement('div')；
+没有任何的
+    s.风格.width = Math.random()*2 + 'px';s.风格.width = Math.random()*2 + 'px';'px';s.风格.width = Math.random()*2 + 'px';
+    s.风格.height = s.风格.width;s.风格.height = s.风格.width;s.风格.height = s.风格.width;s.风格.height = s.风格.width;
+s.风格.left = Math.random (() *100 + '%';s.风格.left = Math.没有人 (() *100 + '%';s.风格.left = Math.random (() *100 + '%';s.风格.left = Math.random (() *100 + '%';风格.left = Math.random (() *100 + '%';left = Math.random()*100 + '%';s.风格.left = Math.random()*100 + '%';风格.left = Math.random()*100 + '%';
+没有任何的数据.
+时间的变化: 时间的变化: 时间的变化:s.风格.animationDelay = Math.random()*2 + 's';s.风格.animationDelay = Math.random()*2 + 's';
+    BG.appendChild(s);BG.appendChild(s);
 }
 // 循环生成流星
-function addShootingStar(){
-    const star = document.createElement('div');
-    star.className='shooting-star';
-    star.style.width = Math.random()*120 + 80 + 'px';
-    star.style.left = Math.random()*80 + 20 + '%';
-    star.style.top = Math.random()*40 + '%';
-    star.style.animationDelay = '0s';
-    bg.appendChild(star);
-    setTimeout(()=>star.remove(),4000);
+函数addShootingStar 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 没有 (星)
+常量star=文档.createElement('div')；=文档.createElement('div')；
+星标.className='流星'；
+星标.风格.width=Math.random()*120+80+'px'；.风格.width=Math.random()*120+80+'px'；
+    星标.风格.left = Math.random()*80 + 20 + '%';星标.风格.left = Math.random()*80 + 20 + '%';
+没有任何的方法可以让你得到一个比较好的结果.
+星。风格.animationDelay='0s'；。风格.animationDelay='0s'；.animationDelay='0s'；.风格.animationDelay='0s'；
+BG.appendChild(星标)；
+时间过去了,
 }
-setInterval(addShootingStar, 1200);
-</script>
-</body>
-</html>
+setInterval(addShootingStar，1200)；
+</剧本>
+</身体>身体>身体>身体>
+</html>html>html>html>
